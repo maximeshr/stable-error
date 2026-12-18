@@ -27,7 +27,7 @@ jobs:
         if: runner.os == 'Windows'
         run: git config --global core.autocrlf false
       - uses: actions/checkout@v7.0.1
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
           node-version: "26" # current LTS
           cache: true
@@ -60,7 +60,7 @@ jobs:
         node: ["22", "24"]
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.23.1
         with:
           node-version: "26" # current LTS
           cache: true
